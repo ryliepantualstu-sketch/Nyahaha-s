@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Nyahaha's Tailwind Website</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+</head>
+<body class="font-sans bg-gray-100 text-gray-800">
+
+    <header class="bg-blue-600 text-white p-4">
+        <nav class="container mx-auto flex justify-between items-center">
+            <h1 class="text-2xl font-bold">Nyahaha's Site</h1>
+            <ul class="flex space-x-6">
+                <li><a href="#" class="hover:text-yellow-300 transition">Home</a></li>
+                <li><a href="#" class="hover:text-yellow-300 transition">About</a></li>
+                <li><a href="#" class="hover:text-yellow-300 transition">Projects</a></li>
+                <li><a href="#" class="hover:text-yellow-300 transition">Contact</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <section class="bg-cover bg-center h-64 flex items-center justify-center text-center text-white" 
+        style="background-image: url('https://source.unsplash.com/1600x600/?technology');">
+        <div class="bg-black bg-opacity-50 p-6 rounded">
+            <h2 class="text-4xl font-bold mb-2">Welcome to My Website</h2>
+            <p class="text-lg">A simple Tailwind-powered page</p>
+            <a href="#content" class="mt-4 inline-block bg-yellow-400 text-black px-4 py-2 rounded hover:bg-yellow-500 transition">Explore</a>
+</div>
+    </section>
+        <div class="container mx-auto flex flex-col md:flex-row my-8 gap-6">
+
+    <aside class="bg-white p-4 rounded shadow md:w-1/4">
+            <h3 class="text-xl font-bold mb-4">Quick Links</h3>
+            <ul class="space-y-2">
+               <li><a href="#" class="block hover:text-blue-600 transition">Profile</a></li>
+               <li><a href="#" class="block hover:text-blue-600 transition">Settings</a></li>
+               <li><a href="#" class="block hover:text-blue-600 transition">Resources</a></li>
+               <li><a href="#" class="block hover:text-blue-600 transition">Help</a></li>
+            </ul>
+    </aside>
+
+    <main id="content" class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-6 flex-1">
+        <article class="bg-white p-4 rounded shadow hover:shadow-lg transition">
+            <h2 class="text-lg font-bold mb-2">Embracing Change</h2>
+            <p>Life is full of changes, and learning to adapt makes us stronger. Change is not the end, but the beginning of something new and better.</p>
+        </article>
+        <article class="bg-white p-4 rounded shadow hover:shadow-lg transition">
+            <h2 class="text-lg font-bold mb-2">The Power of Gratitude</h2>
+            <p>Practicing gratitude every day can transform the way we see life. Focusing on what we have brings more peace and happiness than chasing what we lack.</p>
+        </article>
+        <article class="bg-white p-4 rounded shadow hover:shadow-lg transition">
+            <h2 class="text-lg font-bold mb-2">Finding Balance</h2>
+            <p>Balancing work, relationships, and self-care is the key to a meaningful life. Remember, taking care of yourself is just as important as caring for others.</p>
+        </article>
+        <article class="bg-white p-4 rounded shadow hover:shadow-lg transition">
+            <h2 class="text-lg font-bold mb-2">Lessons from Failure</h2>
+            <p>Failure is not the opposite of success—it’s part of the journey. Every mistake teaches us something valuable about ourselves and our goals.</p>
+        </article>
+    </main>
+</div>
+
+    <footer class="bg-gray-800 text-white text-center p-4 mt-6">
+            <p>&copy; 2025 Nyahaha's Website. All rights reserved.</p>
+    </footer>
+</body>
+</html>
